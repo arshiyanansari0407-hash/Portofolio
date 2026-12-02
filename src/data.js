@@ -10,14 +10,14 @@ import Tools1 from "/assets/tools/vscode.png";
 import Tools2 from "/assets/tools/reactjs.png";
 import Tools3 from "/assets/tools/nextjs.png";
 import Tools4 from "/assets/tools/tailwind.png";
-import Tools5 from "/assets/tools/bootstrap.png";
+import Tools5 from "/assets/tools/python.png";
 import Tools6 from "/assets/tools/js.png";
 import Tools7 from "/assets/tools/nodejs.png";
 import Tools8 from "/assets/tools/github.png";
-import Tools9 from "/assets/tools/ai.png";
-import Tools10 from "/assets/tools/canva.png";
+import Tools9 from "/assets/tools/mongodb.png";
+import Tools10 from "/assets/tools/mui.png";
 import Tools11 from "/assets/tools/figma.png";
-import Tools12 from "/assets/tools/kotlin.png";
+import Tools12 from "/assets/tools/postman.png";
 import Tools13 from "/assets/tools/firebase.png";
 import Tools14 from "/assets/tools/html.png";
 import Tools15 from "/assets/tools/css.png";
@@ -25,6 +25,10 @@ import Tools16 from "/assets/tools/ts.png";
 import Tools17 from "/assets/tools/php.png";
 import Tools18 from "/assets/tools/vite.png";
 import Tools19 from "/assets/tools/mysql.png";
+import Tools20 from "/assets/tools/vercel.png";
+import Tools21 from "/assets/tools/razorpay.png";
+import Tools22 from "/assets/tools/git.png";
+import Tools23 from "/assets/tools/express.png";
 
 
 export const listTools = [
@@ -130,53 +134,99 @@ export const listTools = [
     id: 15,
     gambar: Tools19,
     nama: "MySql",
-    ket: "Framework",
+    ket: "Database",
     dad: "1900",
+  },
+  {
+    id: 16,
+    gambar: Tools5,
+    nama: "Python",
+    ket: "Language",
+    dad: "1600",
+  },
+  {
+    id: 17,
+    gambar: Tools9,
+    nama: "MongoDB",
+    ket: "Database",
+    dad: "1700",
+  },
+  {
+    id: 18,
+    gambar: Tools10,
+    nama: "Material UI",
+    ket: "Component Library",
+    dad: "1800",
+  },
+  {
+    id: 19,
+    gambar: Tools12,
+    nama: "Postman",
+    ket: "API Testing Tool",
+    dad: "1900",
+  },
+  {
+    id: 20,
+    gambar: Tools20,
+    nama: "Vercel",
+    ket: "Deployment Platform",
+    dad: "2000",
+  },
+  {
+    id: 21,
+    gambar: Tools21,
+    nama: "Razorpay",
+    ket: "Payment Gateway",
+    dad: "2100",
+  },
+  {
+    id: 22,
+    gambar: Tools22,
+    nama: "Git",
+    ket: "Version Control System",
+    dad: "2200",
+  },
+  {
+    id: 23,
+    gambar: Tools23,
+    nama: "Express",
+    ket: "Node.js Framework",
+    dad: "2300",
   },
 ];
 
 // import Proyek1 from "/assets/proyek/proyek1.jpg";
 import Portfolio from "/assets/proyek/Portfolio.jpeg";
-// import Proyek3 from "/assets/proyek/proyek3.jpg";
-// import Proyek4 from "/assets/proyek/proyek4.jpg";
-// import Proyek5 from "/assets/proyek/proyek5.jpg";
-// import Proyek6 from "/assets/proyek/proyek6.jpg";
+import NaazPlywood from "/assets/proyek/NaazPlywood.jpeg";
+import ranklov from "/assets/proyek/ranklov.jpeg";
+import demo from "/assets/proyek/demoproject.jpeg";
+import github from "/assets/proyek/github.jpg";
 
 export const listProyek = [
   {
     id: 1,
+    image: ranklov,
+    title: "RankLov - Paid Ranking & Sponsored Listing Platform",
+    subtitle: "Full-stack real-time dynamic ad placement and ranking platform...",
+    fullDescription:"A full-stack web application built with TypeScript, React, Vite, and Firebase Firestore that allows users to securely purchase and manage sponsored featured listings with integrated Razorpay payment gateway workflows.",
+    borderColor: "#10B981",
+    gradient: "linear-gradient(180deg, #10B981, #000)",
+    url: "https://ranklov.com/",
+    dad: "100",
+  },
+  {
+    id: 2,
+    image: NaazPlywood,
     title: "Naaz - Plywood E-Commerce",
     subtitle: "Full-stack eCommerce & factory order management system...",
     fullDescription: "A full-stack eCommerce and factory order management application built with React, Node.js, Express, and MongoDB featuring responsive Tailwind CSS interfaces.",
     borderColor: "#3B82F6",
     gradient: "linear-gradient(145deg, #3B82F6, #000)",
     url: "https://github.com/arshiyanansari0407-hash/Plywood-Fullstack",
-    dad: "100",
+    dad: "200",
   },
-  // {
-  //   id: 2,
-  //   image: Proyek2,
-  //   title: "IoT Air Quality Monitoring",
-  //   subtitle: "A smart IoT system designed to measure and analyze air quality...",
-  //   fullDescription:"A smart IoT system designed to measure and analyze air quality using sensors connected to a mobile application. The app provides real-time updates on air quality levels, empowering users to make healthier lifestyle decisions based on environmental conditions. This project showcases the potential of IoT in addressing environmental and public health issues.",
-  //   borderColor: "#10B981",
-  //   gradient: "linear-gradient(180deg, #10B981, #000)",
-  //   url: "https://github.com/rissss21",
-  //   dad: "200",
-  // },
-  // {
-  //   id: 3,
-  //   image: Proyek3,
-  //   title: "IoT Heartbeat Monitoring System",
-  //   subtitle: "An IoT-based healthcare project developed to measure and monitor...",
-  //   fullDescription:"An IoT-based healthcare project developed to measure and monitor heart rate in real-time. The system connects sensors to a local web server, enabling users and healthcare providers to track data directly from a web interface. This project highlights the integration of hardware and software to create efficient medical solutions that can be applied in local clinics or personal health monitoring.",
-  //   borderColor: "#3B82F6",
-  //   gradient: "linear-gradient(145deg, #3B82F6, #000)",
-  //   url: "https://github.com/rissss21",
-  //   dad: "300",
-  // },
   {
-    id: 2,
+    id: 3,
     image: Portfolio,
     title: "Personal Web Portfolio",
     subtitle: "An interactive web portfolio showcasing my professional journey...",
@@ -184,19 +234,30 @@ export const listProyek = [
     borderColor: "#10B981",
     gradient: "linear-gradient(180deg, #10B981, #000)",
     url: "https://github.com/arshiyanansari0407-hash/Portofolio",
+    dad: "300",
+  },
+  {
+    id: 4,
+    image: demo,
+    title: "Student Marks Index",
+    subtitle: "A web-based student marks management and academic performance tracking system...",
+    fullDescription:"Student Marks Index is a web-based application designed to manage student records, maintain subject-wise marks, calculate total scores and grades, and review academic performance through an organized dashboard.",
+    borderColor: "#7C3AED",
+    gradient: "linear-gradient(145deg, #7C3AED, #3B82F6, #000)",
+    url: "https://github.com/arshiyanansari0407-hash/demo-project",
     dad: "400",
   },
-  //   {
-  //   id: 5,
-  //   image: Proyek5,
-  //   title: "Color Blindness Detection App",
-  //   subtitle: "A cross-platform application available on both mobile and desktop...",
-  //   fullDescription:"A cross-platform application available on both mobile and desktop, created to help identify different types of color blindness through color recognition tests. The app provides users with instant results, making it useful for educational, medical, and self-assessment purposes. Its intuitive design and accessibility aim to support individuals in understanding and managing color vision deficiencies.",
-  //   borderColor: "#3B82F6",
-  //   gradient: "linear-gradient(145deg, #3B82F6, #000)",
-  //   url: "https://github.com/rissss21",
-  //   dad: "500",
-  // },
+    {
+    id: 6,
+    image: github,
+    title: "Developer Portfolio",
+    subtitle: "Full-stack MERN & Python AI developer portfolio showcasing my projects...",
+    fullDescription:"A personal portfolio built with the Python, showcasing my projects, skills and GitHub profile for web and mobile platforms.",
+    borderColor: "#39D353",
+    gradient: "linear-gradient(145deg, #39D353, #000)",
+    url: "https://github.com/arshiyanansari0407-hash",
+    dad: "500",
+  },
   // {
   //   id: 6,
   //   image: Proyek6,
